@@ -1,48 +1,27 @@
-# .
+# Version Checker Frontend
 
-This template should help get you started developing with Vue 3 in Vite.
+This folder contains the Vue 3, TypeScript, and Vite frontend scaffold for the Python version-checking practice project. It is not connected to the FastAPI backend yet.
 
-## Recommended IDE Setup
+## Requirements
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Node.js 20.19+ or 22.12+.
+- npm.
 
-## Recommended Browser Setup
+## Development
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+Run the type check and production build with:
 
-```sh
+```bash
 npm run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+To run ESLint, use `npm run lint`. The app currently contains the Vue starter views; version-checking UI and backend integration are future work.
 
-```sh
-npm run lint
-```
+## Русский
+
+Это заготовка интерфейса на Vue 3, TypeScript и Vite. Она пока не подключена к FastAPI и не выполняет проверку версий; доступны команды запуска, проверки типов и сборки.
